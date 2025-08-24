@@ -1,0 +1,107 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover * {
+    color: aqua;
+}
+
+.news {
+    padding: 20px 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 40px auto 0;
+}
+
+.news__row {
+    display: flex;
+    gap: 20px;
+}
+
+.news__col {
+    display: flex;
+    flex-direction: column;
+}
+
+.news__col--left {
+    flex: 1;
+}
+
+.news__col--main {
+    flex: 2;
+}
+
+.news__col--right {
+    flex: 1;
+}
+
+.news__col img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+.news__col--left article a {
+    display: flex;
+    gap: 10px;
+}
+
+.news__col--left img {
+    width: 40%;
+    object-fit: cover;
+}
+
+.news-item.small {
+    display: flex;
+    gap: 10px;
+    border-bottom: 1px solid #dedede;
+    padding-bottom: 15px;
+}
+
+.news-item.small,
+.news-item.medium {
+    margin-bottom: 15px;
+}
+
+.news-item h2,
+.news-item h4 {
+    margin-top: 10px;
+    line-height: 1.2;
+    font-weight: 600;
+    color: #333;
+}
+
+.news-item.main h2 {
+    font-size: 3rem;
+}
+
+.news-item.main p {
+    margin-top: 12px;
+    font-size: 1.4rem;
+    color: #444;
+    line-height: 1.5;
+}
+
+.news-item.small h4 {
+    font-size: 1.4rem;
+}
+
+.news-item.medium h4 {
+    font-size: 1.6rem;
+}
+
+.news-item a:hover h2,
+.news-item a:hover h4 {
+    color: #0077cc;
+}

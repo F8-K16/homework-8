@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fff;
+    color: #111;
+}
+
+.container {
+    max-width: 80%;
+    margin: 0 auto;
+}
+
+.top-banner {
+    background: #000;
+    color: #fff;
+    font-size: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px 16px;
+    position: relative;
+}
+
+.top-banner a {
+    color: #fff;
+    font-weight: bold;
+    margin-left: 8px;
+    text-decoration: underline;
+}
+
+.top-banner .lang {
+    position: absolute;
+    right: 20px;
+    font-size: 13px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav a {
+    margin: 0 12px;
+    color: #111;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+}
+
+.nav a.active {
+    border-bottom: 2px solid #111;
+}
+
+.search-icons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.search-box {
+    position: relative;
+}
+
+.search-box input {
+    padding: 8px 30px 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.search-box i {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #888;
+}
+
+.main {
+    display: flex;
+    margin-top: 10px;
+}
+
+.sidebar {
+    width: 250px;
+    border-right: 1px solid #eee;
+    padding: 0 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar li {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.sidebar li:hover {
+    color: #e63946;
+}
+
+.banner {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 40px 20px 10px 50px;
+    padding: 0 50px;
+    background: #000;
+    color: #fff;
+}
+
+.banner-content {
+    max-width: 40%;
+}
+
+.banner-heading {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.banner-content .apple-logo {
+    width: 40px;
+    margin-bottom: 10px;
+}
+
+.banner-content h2 {
+    font-size: 16px;
+    font-weight: normal;
+}
+
+.banner-content p {
+    margin: 10px 0 24px;
+    font-size: 40px;
+    font-weight: 600;
+}
+
+.banner-content a {
+    color: #fff;
+    text-decoration: none;
+    border-bottom: 1px solid #fff;
+}
+
+.banner-image img {
+    max-width: 450px;
+}
